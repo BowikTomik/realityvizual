@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video z&nbsp;fotek nemovitosti do 48&nbsp;hodin | RealityVizual</title>
+<meta name="description" content="Nemovitost nafotíte mobilem, do 48 hodin dostanete hotové video na Sreality, web i Instagram. Bez kameramana. První video za 497 Kč.">
+<meta property="og:title" content="Dnes fotky. Pozítří video.">
+<meta property="og:description" content="Video k inzerátu z fotek, které nafotíte mobilem. První za 497 Kč.">
+<!-- DOPLNIT: og.jpg 1200 × 630 px, záběr ze skutečného videa -->
+<meta property="og:image" content="https://realityvizual.cz/og.jpg">
+<meta name="theme-color" content="#F5F7F3">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..800&display=swap" rel="stylesheet">
+<script>
+  // Animace jen tam, kde je návštěvník chce a kde je na ně místo.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && innerHeight >= 600) document.documentElement.classList.add('anim');
+  document.documentElement.classList.add('js');
+  // Pojistka: když se hlavní skript nespustí, obsah nesmí zůstat schovaný.
+  function rvFallback() { if (!window.rvReady) document.documentElement.classList.remove('anim', 'js'); }
+  addEventListener('error', rvFallback);
+  addEventListener('load', function () { setTimeout(rvFallback, 1500); });
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Kresby "fotek": jedna sada pro celý web, všechny 16:9 s hlavním motivem uprostřed -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="s-dum" viewBox="0 0 480 270">
+      <path fill="#CBE5EE" d="M0 0h480v270H0z"/>
+      <circle cx="398" cy="54" r="24" fill="#FFD35C"/>
+      <path d="M46 62h64a13 13 0 0 0 0-26 11 11 0 0 0-8 2 20 20 0 0 0-38 4 11 11 0 0 0-18 20zM318 40h46a9 9 0 0 0 0-18 8 8 0 0 0-5 1 15 15 0 0 0-28 4 8 8 0 0 0-13 13z" fill="#fff"/>
+      <path d="M0 176c70-52 130-36 190-14s130-40 290-4v112H0z" fill="#B9D79B"/>
+      <path d="M0 204c90-16 170-12 250-6s150-8 230-2v74H0z" fill="#86B866"/>
+      <path d="M232 212h30l34 58h-98z" fill="#EFE9DC"/>
+      <path d="M84 140h74v72H84z" fill="#E8E4D8"/><path d="M78 132h86v12H78z" fill="#333A2C"/>
+      <path d="M96 158h50v54H96z" fill="#C9966B"/><path d="M96 170h50M96 183h50M96 196h50" stroke="#A87850" stroke-width="2"/>
+      <path d="M150 112h192v100H150z" fill="#fff"/>
+      <path d="M300 40h20v42h-20z" fill="#B5694A"/>
+      <path d="M132 120 246 40l114 80h-22l-92-64-92 64z" fill="#333A2C"/>
+      <path d="M154 120l92-64 92 64z" fill="#F4F1E9"/>
+      <path d="M232 76h28v28h-28z" fill="#9ACBDC"/><path d="M246 76v28M232 90h28" stroke="#fff" stroke-width="3"/>
+      <path d="M232 148h30v64h-30z" fill="#91E600"/><circle cx="256" cy="182" r="2.500" fill="#14170F"/>
+      <path d="M168 138h48v42h-48zM280 138h46v42h-46z" fill="#9ACBDC"/><path d="M168 160l22-22h12l-34 34zM280 160l22-22h12l-34 34z" fill="#C4E2EB"/>
+      <path d="M192 138v42M303 138v42" stroke="#fff" stroke-width="4"/><path d="M166 180h52M278 180h50" stroke="#D9D3C4" stroke-width="4"/>
+      <path d="M390 214v-42" stroke="#8A6143" stroke-width="9"/><circle cx="390" cy="142" r="36" fill="#5F9A49"/><circle cx="412" cy="160" r="22" fill="#6FAD56"/>
+      <path d="M36 214v-30" stroke="#8A6143" stroke-width="7"/><path d="M36 108l24 78H12z" fill="#5F9A49"/>
+      <path d="M160 214a13 13 0 0 1 26 0zM184 214a11 11 0 0 1 22 0zM300 214a14 14 0 0 1 28 0zM324 214a11 11 0 0 1 22 0z" fill="#4C8039"/>
+    </symbol>
+
+    <symbol id="s-obyvak" viewBox="0 0 480 270">
+      <path fill="#EBDAC2" d="M0 0h480v270H0z"/><path fill="#CFA377" d="M0 206h480v64H0z"/>
+      <path d="M0 226h480M0 248h480M90 206v20M250 206v20M400 206v20M170 226v22M330 226v22M60 248v22M240 248v22M420 248v22" stroke="#B98C60" stroke-width="2"/><path fill="#fff" d="M0 200h480v8H0z"/>
+      <path d="M160 30h160v122H160z" fill="#fff"/><path d="M168 38h144v106H168z" fill="#CBE5EE"/>
+      <path d="M168 116c40-24 80-6 144-18v46H168z" fill="#A9CC88"/><circle cx="280" cy="62" r="13" fill="#FFD35C"/><path d="M240 38v106" stroke="#fff" stroke-width="6"/>
+      <path d="M140 22h200v7H140z" fill="#333A2C"/><path d="M142 29h30c4 46-6 84-12 136h-18zM338 29h-30c-4 46 6 84 12 136h18z" fill="#F7F1E6"/>
+      <path d="M22 70h78v132H22z" fill="#C9966B"/><path d="M30 78h62v34H30zM30 120h62v34H30zM30 162h62v34H30z" fill="#A87850"/>
+      <path d="M34 86h9v26h-9zM56 84h8v28h-8z" fill="#fff"/><path d="M44 82h11v30H44z" fill="#333A2C"/><path d="M65 90h9v22h-9z" fill="#91E600"/><circle cx="46" cy="144" r="10" fill="#fff"/><path d="M62 130h22v24H62z" fill="#E0835A"/><path d="M36 174h50v22H36z" fill="#EFE3CF"/>
+      <ellipse cx="240" cy="238" rx="130" ry="18" fill="#F7F1E6"/>
+      <path d="M164 178v-24a16 16 0 0 1 16-16h120a16 16 0 0 1 16 16v24z" fill="#4D6A45"/><path d="M240 138v40" stroke="#3B5335" stroke-width="2"/>
+      <rect x="150" y="158" width="26" height="52" rx="12" fill="#3B5335"/><rect x="304" y="158" width="26" height="52" rx="12" fill="#3B5335"/>
+      <path d="M172 174h136v32H172z" fill="#5D7E53"/><path d="M240 174v32" stroke="#3B5335" stroke-width="2"/>
+      <path d="M166 210v10M314 210v10" stroke="#A87850" stroke-width="6" stroke-linecap="round"/>
+      <rect x="184" y="152" width="27" height="25" rx="6" fill="#91E600" transform="rotate(-8 197 164)"/><rect x="270" y="152" width="27" height="25" rx="6" fill="#F7F1E6" transform="rotate(8 283 164)"/>
+      <rect x="196" y="222" width="88" height="9" rx="4" fill="#A87850"/><path d="M206 231v18M274 231v18" stroke="#A87850" stroke-width="5"/><path d="M228 208h20v14h-20z" fill="#fff"/>
+      <path d="M374 92v122" stroke="#333A2C" stroke-width="4"/><ellipse cx="374" cy="216" rx="18" ry="5" fill="#333A2C"/><path d="M360 58h28l14 38h-56z" fill="#FFF6E2"/>
+      <path d="M416 60h46v60h-46z" fill="#fff"/><path d="M422 66h34v48h-34z" fill="#E0835A"/><circle cx="439" cy="86" r="9" fill="#FFD35C"/>
+      <path d="M424 214h34l-4-30h-26z" fill="#fff"/><path d="M441 184c-2-20-18-30-26-30 0 18 10 28 26 30zM441 184c0-26 14-38 24-40 2 22-8 36-24 40zM441 184c-8-16-4-36 2-46 8 14 8 32-2 46z" fill="#5F9A49"/>
+    </symbol>
+
+    <symbol id="s-kuchyn" viewBox="0 0 480 270">
+      <path fill="#DDE8D2" d="M0 0h480v270H0z"/><path fill="#D8D2C4" d="M0 214h480v56H0z"/><path d="M0 240h480M60 214l-30 56M180 214l-16 56M300 214l16 56M420 214l30 56" stroke="#C4BDAC" stroke-width="2"/>
+      <path d="M14 28h152v62H14zM314 28h152v62H314z" fill="#fff"/><path d="M64 28v62M115 28v62M365 28v62M415 28v62" stroke="#DCD8CC" stroke-width="3"/><path d="M54 78v6M74 78v6M125 78v6M355 78v6M375 78v6M425 78v6" stroke="#333A2C" stroke-width="3"/>
+      <path d="M14 90h152v46H14zM314 90h152v46H314z" fill="#F4F1E9"/><path d="M14 105h152M14 120h152M314 105h152M314 120h152M40 90v15M80 90v15M120 90v15M60 105v15M100 105v15M140 105v15M40 120v16M80 120v16M340 90v15M380 90v15M420 90v15M360 105v15M400 105v15M440 105v15" stroke="#E2DCCC" stroke-width="2"/>
+      <path d="M176 24h128v96H176z" fill="#fff"/><path d="M184 32h112v80H184z" fill="#CBE5EE"/><path d="M184 92c36-16 70 2 112-12v32H184z" fill="#A9CC88"/><path d="M240 32v80" stroke="#fff" stroke-width="6"/>
+      <path d="M8 136h464v9H8z" fill="#C9966B"/><path d="M14 145h452v70H14z" fill="#54704B"/><path d="M76 145v70M138 145v70M342 145v70M404 145v70" stroke="#435B3C" stroke-width="3"/><path d="M60 156h10M122 156h10M352 156h10M414 156h10" stroke="#EFE3CF" stroke-width="3"/>
+      <path d="M38 136v-18a8 8 0 0 1 16 0v4" fill="none" stroke="#8C9288" stroke-width="5"/><path d="M96 116h14v20H96z" fill="#E0835A"/><path d="M114 110h10v26h-10z" fill="#fff"/>
+      <path d="M388 122h36v14h-36z" fill="#333A2C"/><path d="M424 127h14" stroke="#333A2C" stroke-width="4"/>
+      <path d="M180 0v40M240 0v52M300 0v40" stroke="#333A2C" stroke-width="2.500"/><path d="M180 38c12 0 20 9 20 20h-40c0-11 8-20 20-20zM240 50c12 0 20 9 20 20h-40c0-11 8-20 20-20zM300 38c12 0 20 9 20 20h-40c0-11 8-20 20-20z" fill="#91E600"/>
+      <path d="M172 58h16a8 8 0 0 1-16 0zM232 70h16a8 8 0 0 1-16 0zM292 58h16a8 8 0 0 1-16 0z" fill="#FFF1C2"/>
+      <path d="M126 172h228v14H126z" fill="#C9966B"/><path d="M138 186h204v62H138z" fill="#fff"/><path d="M206 186v62M274 186v62" stroke="#E6E1D4" stroke-width="3"/>
+      <path d="M216 158h48c0 9-9 14-24 14s-24-5-24-14z" fill="#E0835A"/><circle cx="230" cy="154" r="8" fill="#91E600"/><circle cx="245" cy="152" r="9" fill="#FFD35C"/><circle cx="257" cy="156" r="6" fill="#D9573C"/>
+      <path d="M152 206h36v7h-36zM292 206h36v7h-36z" fill="#A87850"/><path d="M157 213l-5 45M183 213l5 45M297 213l-5 45M323 213l5 45" stroke="#333A2C" stroke-width="4"/>
+    </symbol>
+
+    <symbol id="s-loznice" viewBox="0 0 480 270">
+      <path fill="#CFD9E2" d="M0 0h480v270H0z"/><path fill="#CFA377" d="M0 212h480v58H0z"/><path d="M0 232h480M0 252h480M110 212v20M380 212v20M50 232v20M430 232v20" stroke="#B98C60" stroke-width="2"/><path fill="#fff" d="M0 206h480v8H0z"/>
+      <path d="M26 44h96v118H26z" fill="#fff"/><path d="M34 52h80v102H34z" fill="#CBE5EE"/><path d="M34 124c26-18 50 0 80-12v42H34z" fill="#A9CC88"/><path d="M74 52v102M34 98h80" stroke="#fff" stroke-width="5"/>
+      <path d="M14 34h122v7H14z" fill="#333A2C"/><path d="M14 41h24c2 50-4 96-8 152H14zM136 41h-20c-2 50 4 96 8 152h12z" fill="#F4F1E9"/>
+      <path d="M204 30h72v56h-72z" fill="#fff"/><path d="M211 37h58v42h-58z" fill="#E8E1D2"/><path d="M211 79l20-26 14 16 8-8 16 18z" fill="#54704B"/><circle cx="254" cy="49" r="6" fill="#E0835A"/>
+      <rect x="136" y="104" width="208" height="84" rx="14" fill="#C9966B"/>
+      <rect x="154" y="134" width="78" height="38" rx="13" fill="#fff"/><rect x="248" y="134" width="78" height="38" rx="13" fill="#fff"/>
+      <rect x="208" y="146" width="64" height="30" rx="9" fill="#91E600"/>
+      <path d="M130 184c0-12 8-18 20-18h180c12 0 20 6 20 18v50H130z" fill="#F7F3EA"/><path d="M130 196c36-10 76 10 112 2s72-10 108-2v40H130z" fill="#54704B"/>
+      <path d="M146 236v12M334 236v12" stroke="#A87850" stroke-width="8" stroke-linecap="round"/>
+      <path d="M96 182h34v42H96zM350 182h34v42h-34z" fill="#A87850"/><path d="M96 200h34M350 200h34" stroke="#8A6143" stroke-width="2.500"/>
+      <path d="M113 182v-16M367 182v-16" stroke="#333A2C" stroke-width="4"/><path d="M102 148h22l6 20H96zM356 148h22l6 20h-34z" fill="#FFF1C2"/>
+      <path d="M402 50h70v162h-70z" fill="#fff"/><path d="M437 50v162" stroke="#DCD8CC" stroke-width="3"/><path d="M430 124v18M444 124v18" stroke="#333A2C" stroke-width="3"/>
+    </symbol>
+
+    <symbol id="s-terasa" viewBox="0 0 480 270">
+      <path fill="#FBD9A5" d="M0 0h480v270H0z"/><path fill="#F9C38A" d="M0 60h480v210H0z"/><path fill="#F5A673" d="M0 108h480v162H0z"/>
+      <circle cx="240" cy="132" r="42" fill="#FFF0C4"/>
+      <path d="M0 150c60-34 120-22 176-6s110-30 170-18 90 6 134-8v152H0z" fill="#7E9A72"/><path d="M0 172c80-22 150-4 230-8s160-18 250 0v106H0z" fill="#54704B"/>
+      <path d="M0 196h480v74H0z" fill="#C9966B"/><path d="M0 210h480M0 226h480M0 246h480" stroke="#A87850" stroke-width="2.500"/>
+      <path d="M0 150h480M0 168h480M0 184h480" stroke="#333A2C" stroke-width="2.500"/><path d="M0 144h480" stroke="#333A2C" stroke-width="7"/><path d="M30 144v54M130 144v54M240 144v54M350 144v54M450 144v54" stroke="#333A2C" stroke-width="5"/>
+      <path d="M0 22c60 34 110 34 160 4 60 34 110 34 160 4 50 32 110 32 160 0" fill="none" stroke="#333A2C" stroke-width="2"/>
+      <path d="M36 38v8M80 46v8M124 40v8M196 43v8M240 51v8M284 44v8M356 45v8M400 51v8M444 42v8" stroke="#333A2C" stroke-width="3"/>
+      <path d="M36 52m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M80 60m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M124 54m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M196 57m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M240 65m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M284 58m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M356 59m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M400 65m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M444 56m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#FFF6D6"/>
+      <path d="M152 168l14 46h44" fill="none" stroke="#F7F1E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M328 168l-14 46h-44" fill="none" stroke="#F7F1E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M170 220l-6 26M204 220l6 26M310 220l6 26M276 220l-6 26" stroke="#8A6143" stroke-width="5" stroke-linecap="round"/>
+      <rect x="216" y="206" width="48" height="8" rx="4" fill="#fff"/><path d="M240 214v32M226 248h28" stroke="#fff" stroke-width="5"/><path d="M226 190h9v16h-9zM245 190h9v16h-9z" fill="#91E600"/>
+      <path d="M40 252h48l-6-42H46z" fill="#F7F1E6"/><path d="M64 210c-4-30-24-42-36-44 0 26 14 42 36 44zM64 210c2-34 18-50 34-54 2 30-12 50-34 54zM64 210c-10-20-6-48 2-62 10 20 10 44-2 62z" fill="#5F9A49"/>
+      <path d="M398 252h44l-5-36h-34z" fill="#E0835A"/><circle cx="406" cy="206" r="14" fill="#5F9A49"/><circle cx="432" cy="204" r="16" fill="#6FAD56"/><circle cx="419" cy="192" r="15" fill="#5F9A49"/>
+    </symbol>
+
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.500v15a1.500 1.500 0 0 0 2.300 1.270l11.700-7.500a1.500 1.500 0 0 0 0-2.540L9.300 3.230A1.500 1.500 0 0 0 7 4.500z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5" y="4" width="5" height="16" rx="1.500" fill="currentColor"/><rect x="14" y="4" width="5" height="16" rx="1.500" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="./" aria-label="RealityVizual, úvod">
+      <svg viewBox="0 0 489 419" aria-hidden="true"><path fill="#91E600" d="M226.1 321.0L197.7 320.5L169.5 262.5L141.2 204.5L122.1 204.2L103.0 204.0L103.0 262.5L103.0 321.0L51.5 321.0L0.0 321.0L0.0 160.5L0.0 0.0L100.2 0.0C160.3 0.0 204.8 0.4 211.2 1.0C242.2 4.0 268.5 17.3 284.6 38.2C287.0 41.3 291.0 47.8 293.4 52.7C301.8 69.6 304.5 82.7 303.7 103.1C303.1 121.2 299.6 133.3 290.8 148.5C283.0 161.8 268.7 174.6 252.4 182.5C247.2 185.1 243.0 187.4 243.0 187.7C243.0 188.0 258.8 217.8 278.0 254.0C297.2 290.2 313.0 320.0 313.0 320.4C313.0 321.2 259.6 321.6 226.1 321.0Z M182.1 130.4C187.6 127.8 193.2 122.5 196.2 116.7C198.1 113.2 198.5 110.9 198.5 103.0C198.5 92.1 196.9 88.1 190.3 81.9C181.9 74.0 185.0 74.5 141.8 74.2L103.0 73.9L103.0 103.5L103.0 133.1L140.2 132.8C175.8 132.5 177.7 132.4 182.1 130.4Z"/><path fill="#121212" d="M272.1 370.5C262.7 343.8 255.0 321.7 255.0 321.5C255.0 321.2 268.1 321.0 284.0 321.0C299.9 321.0 313.0 320.7 313.0 320.4C313.0 320.0 297.2 290.2 278.0 254.0C258.8 217.8 243.0 188.0 243.0 187.7C243.0 187.4 247.2 185.1 252.4 182.5C257.6 180.0 264.7 175.7 268.2 173.1C274.7 168.1 284.8 158.0 286.7 154.5C287.4 153.4 288.1 152.7 288.3 153.0C288.6 153.3 300.6 192.7 315.0 240.5C329.4 288.4 341.4 327.7 341.6 328.0C341.9 328.2 342.4 327.9 342.8 327.3C343.2 326.7 355.9 285.2 371.0 235.1L398.5 144.0L443.6 144.0L488.7 144.0L440.1 281.5L391.6 419.0L340.4 419.0L289.3 419.0L272.1 370.5Z"/></svg>
+      <span>RealityVizual</span>
+    </a>
+    <a class="btn btn-sm" href="#objednavka" data-open-quiz><span>Chci první video<span class="hide-sm">&nbsp;za 497&nbsp;Kč</span></span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="uvod">
+    <div class="wrap">
+      <h1><span class="row" data-lines>Dnes fotky.</span> <span class="row" data-lines>Pozítří video.</span></h1>
+      <div class="hero-row" data-rise>
+        <p class="lead">Nemovitost nafotíte mobilem. Do 48&nbsp;hodin dostanete hotové video na Sreality, web i&nbsp;Instagram. Bez kameramana a&nbsp;bez natáčení.</p>
+        <div class="hero-cta">
+          <div class="btn-row">
+            <a class="btn btn-lime" href="#objednavka" data-open-quiz><span>Chci první video za 497&nbsp;Kč</span></a>
+            <a class="btn btn-white" href="#strih"><span>Zkusit si to</span></a>
+          </div>
+          <p class="micro">Bez smlouvy. Platíte až po potvrzení objednávky.</p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="reel" id="reel" role="group" aria-label="Pět fotek domu se spojí do jednoho videa">
+        <div class="snap"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-dum"/></svg></div>
+        <div class="snap"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-obyvak"/></svg></div>
+        <div class="snap"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-kuchyn"/></svg></div>
+        <div class="snap"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-loznice"/></svg></div>
+        <div class="snap"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-terasa"/></svg></div>
+        <div class="film" id="hero-film"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement">
+    <p class="wrap statement-text" data-words>Fotky máte. Na kameramana u&nbsp;běžného bytu není čas ani rozpočet. Inzerát tak jde ven bez videa a&nbsp;zájemce listuje dál.</p>
+  </section>
+
+  <section class="pin pin-shoot" id="foceni">
+    <div class="stage shoot-stage">
+      <div class="wrap scene-text" id="shoot-text">
+        <div>
+          <span class="tag">Vaše práce</span>
+          <h2><span class="row" data-lines>Projdete byt s&nbsp;mobilem.</span> <span class="row" data-lines>Tím to pro vás končí.</span></h2>
+        </div>
+        <p>Pošleme vám krátký návod: odkud fotit, jak držet telefon a&nbsp;kolik záběrů stačí. Nic nekupujete a&nbsp;fotit nemusíte umět.</p>
+      </div>
+      <div class="shoot" id="shoot" aria-hidden="true">
+        <div class="pano pano-back" id="pano-back"></div>
+        <div class="phone" id="phone">
+          <div class="phone-screen"><div class="pano" id="pano-front"></div><i class="flash" id="flash"></i><i class="corners"></i></div>
+          <i class="shutter" id="shutter"></i>
+        </div>
+      </div>
+      <div class="tray">
+        <p class="tip" id="tip">Začněte domem zvenku</p>
+        <div class="thumbs" id="thumbs" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cut-section" id="strih">
+    <div class="wrap">
+      <div class="scene-text flat-text">
+        <div>
+          <span class="tag tag-lime">Naše práce</span>
+          <h2 data-lines>Zkuste si sestříhat video sami.</h2>
+        </div>
+        <p>Klikejte na fotky v&nbsp;pořadí, v&nbsp;jakém má zájemce domem projít. Pak si to pusťte.</p>
+      </div>
+      <div class="cut" data-rise>
+        <div class="cut-view" id="cut-view">
+          <div class="film" id="cut-film"></div>
+        </div>
+        <div class="cut-side">
+          <div class="seg" role="group" aria-label="Formát videa">
+            <button type="button" data-format="wide" aria-pressed="true">Na šířku</button>
+            <button type="button" data-format="tall" aria-pressed="false">Na výšku</button>
+          </div>
+          <div class="tiles" id="tiles" role="group" aria-label="Fotky ke střihu"></div>
+          <p class="cut-msg" id="cut-msg" aria-live="polite">Čím má prohlídka začít?</p>
+          <div class="btn-row">
+            <button class="btn" type="button" id="cut-play"><span>Pustit video</span></button>
+            <button class="btn btn-white" type="button" id="cut-auto"><span>Nechat to na vás</span></button>
+          </div>
+        </div>
+      </div>
+      <p class="after">Tohle jsou kreslené fotky, ať si to můžete hned vyzkoušet. U&nbsp;vaší zakázky sladíme světlo a&nbsp;barvy, přidáme přechody, hudbu i&nbsp;texty.</p>
+    </div>
+  </section>
+
+  <section class="section demos-section" id="ukazky">
+    <div class="wrap"><h2 data-lines>Takhle vypadá hotové video</h2></div>
+    <div class="demos" tabindex="0" role="group" aria-label="Ukázky, posouvejte do strany">
+      <figure class="demo"><span class="doplnit">[DOPLNIT: skutečné video 1, byt, na šířku 16:9]</span></figure>
+      <figure class="demo demo-tall"><span class="doplnit">[DOPLNIT: skutečné video 2, na výšku 9:16]</span></figure>
+      <figure class="demo"><span class="doplnit">[DOPLNIT: skutečné video 3, rodinný dům, na šířku 16:9]</span></figure>
+      <figure class="demo demo-tall"><span class="doplnit">[DOPLNIT: skutečné video 4, na výšku 9:16]</span></figure>
+    </div>
+  </section>
+
+  <section class="pin pin-formats" id="formaty">
+    <div class="stage box-stage">
+      <div class="box-bg" id="box-bg"></div>
+      <div class="box-head">
+        <h2><span class="row">Na šířku na portál.</span> <span class="row">Na výšku na Instagram.</span></h2>
+        <p>Vyberete si jeden formát, nebo oba. Když oba, nafotíte každý záběr dvakrát, jednou na šířku a&nbsp;jednou na výšku.</p>
+      </div>
+      <div class="devices" id="devices" aria-hidden="true">
+        <div class="listing dev">
+          <div class="listing-video"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-obyvak"/></svg><i><svg><use href="#i-play"/></svg></i></div>
+          <div class="listing-row"><b></b><b></b></div>
+          <div class="listing-row small"><b></b><b></b><b></b></div>
+        </div>
+        <div class="reels dev">
+          <svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><use href="#s-terasa"/></svg>
+          <div class="reels-ui"><i><svg viewBox="0 0 24 24"><path d="M12 20.500 4 12.700A5 5 0 0 1 11 5.600l1 1 1-1a5 5 0 0 1 7 7.100z" fill="currentColor"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11h-8l-5 4v-4H4z" fill="currentColor"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M3 11 21 3l-6 18-4-7z" fill="currentColor"/></svg></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="names" aria-label="Kam video nahrajete">
+    <div class="names-track" id="names-track"><span>Sreality</span><span>Bezrealitky</span><span>iDNES Reality</span><span>Instagram</span><span>Facebook</span><span>TikTok</span><span>YouTube</span></div>
+  </section>
+
+  <section class="evening" id="hotovo">
+    <div class="wrap">
+      <span class="tag tag-lime">48&nbsp;hodin</span>
+      <h2 class="giant" id="giant">
+        <span class="row"><span class="g">Fotky</span>
+        <span class="g g-ic g-photos" aria-hidden="true"><svg viewBox="0 0 130 84"><rect width="130" height="84" fill="#CBE5EE"/><g><rect x="14" y="20" width="46" height="46" rx="5" fill="#fff" transform="rotate(-10 37 43)"/><rect x="19" y="25" width="36" height="30" fill="#E0835A" transform="rotate(-10 37 43)"/></g><g><rect x="42" y="16" width="46" height="46" rx="5" fill="#fff"/><rect x="47" y="21" width="36" height="30" fill="#FFD35C"/></g><g><rect x="70" y="20" width="46" height="46" rx="5" fill="#fff" transform="rotate(10 93 43)"/><rect x="75" y="25" width="36" height="30" fill="#5F9A49" transform="rotate(10 93 43)"/></g></svg></span>
+        <span class="g">poslané.</span></span>
+        <span class="row"><span class="g">Video</span>
+        <span class="g g-ic g-video" aria-hidden="true"><svg viewBox="0 0 130 84"><rect width="130" height="84" fill="#91E600"/><path d="M50 22v34a4 4 0 0 0 6 3.400l29-17a4 4 0 0 0 0-6.800l-29-17A4 4 0 0 0 50 22z" fill="#14170F"/><rect x="14" y="70" width="102" height="5" rx="2.500" fill="#14170F" opacity=".25"/><rect class="g-bar" x="14" y="70" width="102" height="5" rx="2.500" fill="#14170F"/></svg></span>
+        <span class="g">hotové.</span></span>
+        <span class="row"><span class="g">Vy</span>
+        <span class="g g-ic" aria-hidden="true"><svg viewBox="0 0 130 84" preserveAspectRatio="xMidYMid slice"><svg x="-10" width="150" height="84" viewBox="0 0 480 270"><use href="#s-dum"/></svg></svg></span>
+        <span class="g">na&nbsp;prohlídce.</span></span>
+      </h2>
+      <div class="evening-foot" data-rise>
+        <p>Stáhnete soubor a&nbsp;nahrajete ho k&nbsp;inzerátu. Když něco nesedí, napíšete nám. Jednu úpravu máte vždy v&nbsp;ceně.</p>
+        <a class="btn btn-lime" href="#objednavka" data-open-quiz><span>Chci první video za 497&nbsp;Kč</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="poctive">
+    <div class="wrap">
+      <div class="scene-text flat-text">
+        <h2><span class="row" data-lines>Vylepšíme světlo.</span> <span class="row" data-lines>Byt necháme, jaký je.</span></h2>
+        <p>Nic nepřimalujeme a&nbsp;nic neschováme. Zájemce uvidí ve videu to samé, co na prohlídce, a&nbsp;vy nemusíte nic vysvětlovat.</p>
+      </div>
+      <div class="compare" id="compare" data-rise>
+        <svg class="cmp-after" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#s-kuchyn"/></svg>
+        <div class="cmp-before"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#s-kuchyn"/></svg></div>
+        <span class="cmp-label">Vaše fotka</span><span class="cmp-label right">Ve videu</span>
+        <i class="cmp-handle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i>
+        <input type="range" id="cmp-range" min="0" max="100" value="50" aria-label="Porovnat fotku a záběr z videa">
+      </div>
+    </div>
+  </section>
+
+  <section class="section calc-section" id="kalkulacka">
+    <div class="wrap">
+      <div class="calc">
+        <div class="calc-in">
+          <h2 data-lines>Kolik vás stojí kameraman?</h2>
+          <div class="slider"><label for="k-cena">Jedno video od kameramana</label><output id="o-cena" for="k-cena">3&nbsp;500&nbsp;Kč</output><input type="range" id="k-cena" min="2500" max="20000" step="100" value="3500"></div>
+          <div class="slider"><label for="k-pocet">Nemovitostí za měsíc</label><output id="o-pocet" for="k-pocet">4</output><input type="range" id="k-pocet" min="1" max="30" value="4"></div>
+        </div>
+        <div class="calc-out">
+          <div class="bar"><span>Kameraman</span><b id="b-kam" style="--w:100%"><em>14&nbsp;000&nbsp;Kč</em></b></div>
+          <div class="bar bar-rv"><span>RealityVizual</span><b id="b-rv" style="--w:63%"><em>8&nbsp;800&nbsp;Kč</em></b></div>
+          <p class="calc-sum" aria-live="polite">Za rok vám zůstane <strong id="o-rok">62&nbsp;400&nbsp;Kč</strong></p>
+          <p class="micro">Počítáme s&nbsp;cenou <span id="o-sazba">2&nbsp;200&nbsp;Kč</span> za video podle balíčku, který odpovídá vašemu objemu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cenik">
+    <div class="wrap">
+      <h2><span class="row" data-lines>První video za 497&nbsp;Kč.</span> <span class="row" data-lines>Další od 1&nbsp;586&nbsp;Kč.</span></h2>
+      <div class="prices">
+        <article class="first">
+          <h3>První video</h3>
+          <p class="price">497&nbsp;Kč</p>
+          <ul>
+            <li>Celé video z&nbsp;vašich fotek, žádná zkrácená ukázka</li>
+            <li>Přechody, hudba a&nbsp;texty</li>
+            <li>Sladěné světlo a&nbsp;barvy</li>
+            <li>Jedna úprava a&nbsp;návod k&nbsp;focení</li>
+          </ul>
+          <a class="btn" href="#objednavka" data-open-quiz><span>Chci první video za 497&nbsp;Kč</span></a>
+        </article>
+        <div class="packs">
+          <div class="pack"><i style="--n:1"></i><h3>1 video</h3><p><b>2&nbsp;470&nbsp;Kč</b></p><p class="per">2&nbsp;470&nbsp;Kč za video</p></div>
+          <div class="pack"><i style="--n:3"></i><h3>3 videa</h3><p><b>6&nbsp;600&nbsp;Kč</b></p><p class="per">2&nbsp;200&nbsp;Kč za video</p></div>
+          <div class="pack"><i style="--n:5"></i><h3>10 videí</h3><p><b>19&nbsp;700&nbsp;Kč</b></p><p class="per">1&nbsp;970&nbsp;Kč za video</p></div>
+          <div class="pack"><i style="--n:8"></i><h3>25 videí</h3><p><b>39&nbsp;650&nbsp;Kč</b></p><p class="per">1&nbsp;586&nbsp;Kč za video</p></div>
+        </div>
+      </div>
+      <p class="after">Videa z&nbsp;balíčku čerpáte postupně, jak přibývají zakázky. Roční předplatné stojí jako deset měsíců, dva máte navíc. <span class="doplnit">[DOPLNIT: ceny s&nbsp;DPH, bez DPH, nebo neplátce]</span></p>
+    </div>
+  </section>
+
+  <section class="person">
+    <div class="wrap person-in">
+      <div class="face"><span class="doplnit">[DOPLNIT: fotka Tomáše]</span></div>
+      <div>
+        <h2 data-lines>Ozve se vám Tomáš Bowers</h2>
+        <p>Možná ho už znáte z&nbsp;e-mailu. Potvrdí objednávku, pošle návod k&nbsp;focení a&nbsp;předá vám hotové video. Obvykle odpovídá do pár hodin.</p>
+        <p><a href="mailto:tomas@realityvizual.cz">tomas@realityvizual.cz</a> <span class="doplnit">[DOPLNIT: telefon jako odkaz tel:]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap faq-grid">
+      <h2 data-lines>Než nám pošlete první fotky</h2>
+      <div class="faq">
+        <details><summary>Přišel mi od vás e-mail s&nbsp;videem zdarma. Platí to?</summary><p>Ano. Odpovězte na něj slovem ANO a&nbsp;domluvíme se rovnou tam. Nabídka platí pro makléře, kterým jsme psali.</p></details>
+        <details><summary>Co když se mi video nebude líbit?</summary><p>Napíšete, co změnit, a&nbsp;my to upravíme. Jednu úpravu máte vždy v&nbsp;ceně.</p></details>
+        <details><summary>Odkdy běží těch 48&nbsp;hodin?</summary><p>Od chvíle, kdy máme všechny fotky. Když nějaká chybí, ozveme se dřív, než začneme. Video pak máte obvykle do 48&nbsp;hodin.</p></details>
+        <details><summary>Musím umět fotit?</summary><p>Ne. Stačí mobil a <a href="ebook/jakfotitmobilem/">návod, který si můžete projít už teď</a>.</p></details>
+        <details><summary>Jak se platí?</summary><p>Po potvrzení objednávky vám pošleme podklady k&nbsp;platbě a&nbsp;doklad pro účetnictví. Na webu kartu nezadáváte.</p></details>
+        <details><summary>Zavazuji se k&nbsp;něčemu dalšímu?</summary><p>Ne. Objednáváte jedno video, bez smlouvy a&nbsp;bez předplatného. Balíček řešíte, až když chcete další.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="objednavka">
+    <div class="wrap">
+      <h2><span class="row" data-lines>Fotky už máte.</span> <span class="row" data-lines>Zbývá z&nbsp;nich udělat video.</span></h2>
+      <a class="btn btn-lime" href="mailto:tomas@realityvizual.cz?subject=Objedn%C3%A1vka%20prvn%C3%ADho%20videa" data-open-quiz><span>Chci první video za 497&nbsp;Kč</span></a>
+      <p class="micro">Bez smlouvy. Platíte až po potvrzení objednávky.</p>
+    </div>
+    <div class="strip" aria-hidden="true"><div class="strip-track" id="strip-track"></div></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><b>RealityVizual</b>, videa z&nbsp;fotek pro realitní makléře. <span class="doplnit">[DOPLNIT: jméno podnikatele, sídlo, IČO]</span></p>
+    <p><a href="mailto:tomas@realityvizual.cz">tomas@realityvizual.cz</a> · <a href="zasady-ochrany-osobnich-udaju.html">Zásady ochrany osobních údajů</a> <span class="doplnit">[DOPLNIT: stránka zásad]</span></p>
+  </div>
+</footer>
+
+<!-- Přehrávač: nahoře přepíná fotky a video, při scrollu ukazuje, kde v příběhu jste -->
+<div class="island" id="island" data-mode="phrase">
+  <div class="island-phrase">
+    <p><b>Video</b> <span class="phrase" id="phrase">do 48&nbsp;hodin</span></p>
+    <div class="seg seg-sm" role="group" aria-label="Ukázat fotky, nebo video">
+      <button type="button" data-reel="photos" aria-pressed="true">Fotky</button>
+      <button type="button" data-reel="film" aria-pressed="false">Video</button>
+    </div>
+  </div>
+  <div class="island-play">
+    <button class="play" type="button" id="play" aria-label="Přehrát stránku"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+    <nav class="track" id="track" aria-label="Části příběhu">
+      <a href="#foceni">Fotky</a><a href="#strih">Střih</a><a href="#hotovo">Video</a>
+      <span class="head" id="head" aria-hidden="true"><b id="hours">0&nbsp;h</b></span>
+    </nav>
+  </div>
+</div>
+
+<dialog class="quiz" id="quiz" aria-labelledby="quiz-title">
+  <div class="quiz-inner">
+    <div class="quiz-top">
+      <div class="quiz-bar" aria-hidden="true"><i id="quiz-fill"></i></div>
+      <button class="quiz-close" type="button" data-close-quiz aria-label="Zavřít">×</button>
+    </div>
+    <h2 class="visually-hidden" id="quiz-title">Objednávka prvního videa za 497&nbsp;Kč</h2>
+    <p class="visually-hidden" id="quiz-progress" aria-live="polite"></p>
+
+    <form id="quiz-form" name="objednavka" method="POST" novalidate>
+      <input type="hidden" name="form-name" value="objednavka">
+      <p class="visually-hidden"><label>Nevyplňujte: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+      <fieldset data-step>
+        <legend>Co prodáváte?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="typ" value="Byt"><span>Byt</span></label>
+          <label class="option"><input type="radio" name="typ" value="Rodinný dům"><span>Rodinný dům</span></label>
+          <label class="option"><input type="radio" name="typ" value="Komerční prostor"><span>Komerční prostor</span></label>
+          <label class="option"><input type="radio" name="typ" value="Pozemek nebo jiné"><span>Pozemek nebo něco jiného</span></label>
+        </div>
+      </fieldset>
+      <fieldset data-step hidden>
+        <legend>Kam video nahrajete?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="format" value="Na šířku 16:9 (web a portály)"><span>Na portály a&nbsp;web <small>na šířku</small></span></label>
+          <label class="option"><input type="radio" name="format" value="Na výšku 9:16 (sociální sítě)"><span>Na sociální sítě <small>na výšku</small></span></label>
+          <label class="option"><input type="radio" name="format" value="Obojí (16:9 i 9:16)"><span>Tam i&nbsp;tam <small>oba formáty</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset data-step hidden>
+        <legend>Máte už nafoceno?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="fotky" value="Fotky mám připravené"><span>Ano, můžete začít</span></label>
+          <label class="option"><input type="radio" name="fotky" value="Bude fotit v nejbližších dnech"><span>Budu fotit v&nbsp;nejbližších dnech</span></label>
+          <label class="option"><input type="radio" name="fotky" value="Potřebuje pomoct s focením"><span>Potřebuji poradit s&nbsp;focením</span></label>
+        </div>
+      </fieldset>
+      <fieldset data-step hidden>
+        <legend>Kolik nemovitostí měsíčně nabízíte?</legend>
+        <div class="options options-2">
+          <label class="option"><input type="radio" name="objem" value="1 až 2 měsíčně"><span>1 až 2</span></label>
+          <label class="option"><input type="radio" name="objem" value="3 až 5 měsíčně"><span>3 až 5</span></label>
+          <label class="option"><input type="radio" name="objem" value="6 až 10 měsíčně"><span>6 až 10</span></label>
+          <label class="option"><input type="radio" name="objem" value="Víc než 10 měsíčně"><span>Víc než 10</span></label>
+        </div>
+      </fieldset>
+      <fieldset data-step hidden>
+        <legend>Komu máme video poslat?</legend>
+        <p class="quiz-tip" id="quiz-tip" hidden></p>
+        <div class="field"><label for="f-jmeno">Jméno a&nbsp;příjmení</label><input id="f-jmeno" name="jmeno" autocomplete="name" required></div>
+        <div class="field"><label for="f-email"><span class="nowrap">E-mail</span></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-telefon">Telefon <span class="optional">(nepovinné)</span></label><input id="f-telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <p class="consent">Údaje použijeme jen k&nbsp;této objednávce. <a href="zasady-ochrany-osobnich-udaju.html">Jak s&nbsp;nimi zacházíme</a></p>
+      </fieldset>
+
+      <p class="quiz-error" id="quiz-error" role="alert"></p>
+      <div class="quiz-nav">
+        <button class="link-btn" type="button" id="quiz-back" hidden>Zpět</button>
+        <button class="btn" type="button" id="quiz-next"><span>Pokračovat</span></button>
+        <button class="btn btn-lime" type="submit" id="quiz-submit" hidden><span>Objednat za 497&nbsp;Kč</span></button>
+      </div>
+    </form>
+
+    <div class="quiz-result" id="quiz-done" hidden>
+      <h3 id="quiz-done-title">Díky, máme to.</h3>
+      <ol>
+        <li>Potvrdíme objednávku <span class="nowrap">e-mailem</span>, obvykle do pár hodin.</li>
+        <li>Pošleme návod k&nbsp;focení a&nbsp;podklady k&nbsp;platbě.</li>
+        <li>Do 48&nbsp;hodin od všech fotek máte video.</li>
+      </ol>
+      <button class="btn" type="button" data-close-quiz><span>Zavřít</span></button>
+    </div>
+    <div class="quiz-result" id="quiz-mail" hidden>
+      <h3 id="quiz-mail-title">Ještě jedno kliknutí</h3>
+      <p>Objednávku jsme vám připravili do <span class="nowrap">e-mailu</span>. Stačí ji odeslat a&nbsp;Tomáš se ozve, obvykle do pár hodin.</p>
+      <a class="btn btn-lime" id="quiz-mailto" href="mailto:tomas@realityvizual.cz"><span>Odeslat objednávku <span class="nowrap">e-mailem</span></span></a>
+      <p class="micro">Neotevřel se vám <span class="nowrap">e-mail</span>? Napište na <a href="mailto:tomas@realityvizual.cz">tomas@realityvizual.cz</a>.</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="script.js" defer></script>
+</body>
+</html>

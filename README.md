@@ -10,6 +10,7 @@ Statický web. Žádný build, žádné závislosti, žádný framework.
 Web žije ve složce verze. Nasazuje se vždy ta, která je uvedená v `netlify.toml`.
 
 ```
+v3/                     ← nová verze (2026-12), zatím nenasazená; čeká na ukázková videa a příjem objednávek
 v2/                     ← aktuálně nasazovaná verze
   index.html            Kompletní stránka včetně objednávkového kvízu
   styles.css            Všechny styly (design tokeny světlý/tmavý režim, sekce, kvíz, responzivita)
